@@ -108,8 +108,10 @@ footer{padding:2rem 0 3rem;color:var(--sv);border-top:1px solid var(--line);marg
 
 // 1. Homepage banner slides. Add, remove or reorder slides. img = banner1, banner2 (see the photos at the bottom of the file)
 const SLIDES = [
-  { img:'banner1', alt:'NOVEMBER debut announcement', kicker:'Debut announcement', headline:'NOVEMBER DEBUT COMING SOON',
-    text:'Five members. One band. Debut details coming soon.', links:[['Meet NOVEMBER','#artist-november'],['Explore music','#music']] },
+  { img:'banner1', alt:'NOVEMBER debut announcement', kicker:'Debut announcement', headline:'NOVEMBER DEBUT',
+    text:'Debut song "RUNAWAY SUMMER" is out now', links:[['Listen now','https://suno.com/s/p8DIPYwB9BRNtGvK'],['Meet NOVEMBER','#artist-november'],['Explore music','#music']] },
+  {img:'banner3', pos:'50% 34%', alt:'THE SUMMER OF 1999 album cover by NOVEMBER', kicker:'NOVEMBER · Debut album', headline:'THE SUMMER OF 1999',
+    text:'The debut album. Coming soon.', links:[['Album details','#album-the-summer-of-1999'],['Meet NOVEMBER','#artist-november']] },
   { img:'banner2', alt:'NO RULES by NOX and VANTA', kicker:'NOX × VANTA', headline:'NO RULES',
     text:'The collaboration single from NOX and VANTA.', links:[['Listen now','#album-no-rules'],['Meet the artists','#artists']] }
 ];
@@ -131,6 +133,7 @@ const ARTISTS = {
 // 3. Releases: id, artist key (or collab), label shown, title, type, Suno link
 const R = (id,artist,by,title,type,suno) => ({id,artist,by,title,type,suno,story:'',lore:'',tracks:[]});
 const ALBUMS = [
+  R('the-summer-of-1999','november','NOVEMBER','THE SUMMER OF 1999','Debut album · Coming soon',''),
   R('noir-bloom','nox','NOX','NOIR BLOOM','Album','https://suno.com/s/JKgBJxzynjXpvBhp'),
   R('act-1-love-illusion','nox','NOX','ACT I - LOVE & ILLUSION','Album','https://suno.com/s/iZCfJexTC62aPjOZ'),
   R('act-2-spark-desire','nox','NOX','ACT II - SPARK & DESIRE','Album','https://suno.com/s/PfCfgMYEnXoOudYO'),
@@ -146,6 +149,9 @@ const ALBUMS = [
 // 4. Details per release. Copy this example, change the id, and fill in what you have.
 // tracks: title + suno (the song's Suno link). Each track gets a button that opens it on Suno.
 const EXTRA = {
+  'the-summer-of-1999': { tracks:[
+    {title:'RUNAWAY SUMMER', suno:'https://suno.com/s/p8DIPYwB9BRNtGvK'}
+  ] },
   'noir-bloom': { tracks:[
     {title:"CRIMSON HOUR (title)", suno:'https://suno.com/s/uIpzjSdZEGNywWxS'},
     {title:"GHOST OF YOU", suno:'https://suno.com/s/eq28vbYUO1PUATFA'},
